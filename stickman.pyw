@@ -254,7 +254,7 @@ def ciz():
         cv.create_rectangle(ex, ey, ex+ew, ey+eh, fill="#C6C6C6", outline="#373737", width=2)
         cv.create_line(ex+1, ey+1, ex+ew-1, ey+1, fill="#FFFFFF", width=2)
         cv.create_line(ex+1, ey+1, ex+1, ey+eh-1, fill="#FFFFFF", width=2)
-        cv.create_text(ex+36, ey+11, text="Envanter", fill="#3F3F3F", font=("Arial", 8, "bold"))
+        cv.create_text(ex+36, ey+11, text="Inventory", fill="#3F3F3F", font=("Arial", 8, "bold"))
         for i, e in enumerate(ESYA):
             ix, iy = ex+6+(i%7)*25, ey+22+(i//7)*25
             slot_kutu(ix, iy, ix+23, iy+23, False)
